@@ -1,10 +1,10 @@
 
 export default {
-  botName: 'DPK',
+  botName: 'DPK BOT',
   creator: 'Mrdarkastamikaelsondpk',
 
   botNumber: process.env.BOT_NUMBER || '509XXXXXXXX',
-  adminNumber: process.env.ADMIN_NUMBER || '509XXXXXXXX',
+  adminNumber: process.env.ADMIN_NUMBER || '50943797128',
 
   prefix: process.env.PREFIX || '.',
 
