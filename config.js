@@ -1,8 +1,12 @@
+
 export default {
   botName: 'DPK',
-  creator: '—͟͞͞𝐌𝐑 𝐃𝐀𝐑𝐊 𝐀𝐒𝐓𝛥 𝐌𝐈𝐊𝐀𝐄𝐋𝐒𝐎𝐍 𝐀𝐃𝐊xDPK',
-  botNumber: process.env.BOT_NUMBER || '50943268312',
-  adminNumber: process.env.ADMIN_NUMBER || '50943797128',
+  creator: 'Mrdarkastamikaelsondpk',
+
+  botNumber: process.env.BOT_NUMBER || '509XXXXXXXX',
+  adminNumber: process.env.ADMIN_NUMBER || '509XXXXXXXX',
+
   prefix: process.env.PREFIX || '.',
+
   sessionDir: process.env.SESSION_DIR || './session'
 }
